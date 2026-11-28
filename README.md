@@ -50,19 +50,6 @@ Computer Science student at Helwan National University (Databases specialization
 - Couch, an entertainment rating web app
 - ESP-based IoT project for controlling a ceiling fan and light from a phone
 
-## GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samplezz/Samplezz/cards/summary-dark.svg">
-    <img src="https://raw.githubusercontent.com/Samplezz/Samplezz/cards/summary-light.svg" width="400" alt="GitHub stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samplezz/Samplezz/cards/languages-dark.svg">
-    <img src="https://raw.githubusercontent.com/Samplezz/Samplezz/cards/languages-light.svg" width="400" alt="Most used languages">
-  </picture>
-</p>
-
 ## Contribution Graph
 
 <p align="center">
