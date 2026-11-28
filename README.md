@@ -1,22 +1,30 @@
-# Hi there, I'm Louay Mohammed! 👋
+# Louay Mohammed
 
-## 🎮 Esports Enthusiast | 📊 Data Science Student | 🖥️ Tech & Gaming Geek
+Computer Science student at Helwan National University (Databases specialization, class of 2028). I build software, work with data, and have hands-on experience in web development and IoT.
 
-Welcome to my GitHub! I'm Louay Mohammed, a passionate Esports Community Manager and a Computer Science student specializing in Data Science. My journey in gaming and technology has led me to explore content creation, social media management, and data-driven decision-making in Esports.
+## Experience
 
-### 🔥 About Me
-- 🎮 **Esports Specialist** – Managing content & social media for top esports teams like Pegasus Esports, Vision Esports, and Twisted Minds.
-- 📊 **Data Science Major** – Studying Computer Science with a focus on **Robotics** at Helwan National University.
-- 🏆 **Tournament Organizer** – Hosted and managed several esports competitions.
-- 🎥 **Content & Social Media Manager** – Boosted engagement and views for esports teams, contributing to Twisted Minds winning the **Best Club Award at Gamers8**.
-- 🕹️ **Game Development & Coding Enthusiast** – Always exploring new tech, programming, and game dev trends.
+- **IoT Engineer Trainee**, The Arab Contractors (Aug 2026 to Sep 2026)
+- **Web Development Trainee**, Information Technology Institute (ITI) (Aug 2025 to Sep 2025), C# and .NET
+- **Esports Admin**, 2XKO Tournament at Esports Summit 2025 (Oct 2025)
+- **Esports Community and Content Manager** across Egypt and MENA (3+ years), previously at MSI Egypt
 
-### 🚀 Skills & Technologies
-- **Languages:** Python, SQL, JavaScript
-- **Tools:** Visual Studio, Git, Excel, Power BI
-- **Esports Management:** Social Media Strategy, Content Creation, Analytics, Event Organization
-- **Other Interests:** AI, Data Visualization, Machine Learning
-- 
+## Skills
+
+- **Languages:** Python, SQL, JavaScript, C#
+- **Data:** SQL Server, SSIS (ETL), Excel, Power BI
+- **Tools:** Git, Visual Studio
+- **Interests:** Databases, data engineering, machine learning, web development, IoT
+
+## Projects
+
+- Course registration web app, built as a replacement for my university's portal
+- Couch, an entertainment rating web app
+- ESP-based IoT project for controlling a ceiling fan and light from a phone
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/louaymohammed/
 ## 📊 My Stats & Tools
 <p align="center">
 
