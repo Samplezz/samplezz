@@ -28,47 +28,32 @@ LinkedIn: https://www.linkedin.com/in/louaymohammed/
 ## 📊 My Stats & Tools
 <p align="center">
 
-  <!-- 🌍 Location & University -->
-  <img src="https://img.shields.io/badge/Location-Egypt-black?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/University-Helwan%20National%20University-darkred?style=for-the-badge" />
-
-  <!-- 💻 Tools -->
-  <img src="https://img.shields.io/badge/Editor-Visual%20Studio-purple?style=for-the-badge&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/IDE-JetBrains-9900cc?style=for-the-badge&logo=jetbrains&logoColor=white" />
-
-  <!-- 🌐 Tech Stack -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-  <!-- 🔗 Live Demo -->
-  <a href="https://samplezz.github.io/cgpa-calculator/">
-    <img src="https://img.shields.io/badge/Live%20Demo-Available-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-
-  <!-- 📫 Contact -->
-  <a href="mailto:justmrsample@gmail.com">
-    <img src="https://img.shields.io/badge/Email-justmrsample@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <!-- 🔗 Socials -->
-  <a href="https://solo.to/sampledoom">
-    <img src="https://img.shields.io/badge/My%20Links-solo.to/sampledoom-1DA1F2?style=for-the-badge&logo=linktree&logoColor=white" />
-  </a>
-
-  <!-- 📈 GitHub Profile Stats -->
-  <img src="https://komarev.com/ghpvc/?username=Samplezz&style=for-the-badge&color=blue" />
-  <img src="https://img.shields.io/github/followers/Samplezz?label=Followers&style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/github/stars/Samplezz/cgpa-calculator?style=for-the-badge&logo=github&label=Stars" />
-
-</p>
+## Tech Stack
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Samplezz&show_icons=true&theme=radical&hide_border=true" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samplezz&layout=compact&theme=radical&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=py,cs,dotnet,js,ts,html,css,react,postgres,mysql,git,vs,arduino&theme=dark" />
 </p>
 
+## GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Samplezz&theme=radical&hide_border=true" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Samplezz&theme=react-dark&hide_border=true" />
+</p>
+
+## Links
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/louaymohammed/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:justmrsample@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://solo.to/sampledoom">
+    <img src="https://img.shields.io/badge/Links-1DA1F2?style=for-the-badge&logo=linktree&logoColor=white" />
+  </a>
+</p>
 ![Profile views](https://komarev.com/ghpvc/?username=Samplezz&color=blue)
 
-2025/5/2
