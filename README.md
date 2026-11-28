@@ -6,8 +6,8 @@ Computer Science student at Helwan National University (Databases specialization
 
 - **IoT Engineer Trainee**, The Arab Contractors (Aug 2026 to Sep 2026)
 - **Web Development Trainee**, Information Technology Institute (ITI) (Aug 2025 to Sep 2025), C# and .NET
-- **Esports Admin**, 2XKO Tournament at Esports Summit 2025 (Oct 2025)
-- **Esports Community and Content Manager** across Egypt and MENA (3+ years), previously at MSI Egypt
+- **Esports Community and Content Manager** across Egypt and MENA (3+ years), 
+- **previously worked at MSI Egypt**
 
 ## Skills
 
