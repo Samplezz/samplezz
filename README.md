@@ -41,7 +41,7 @@ Computer Science student at Helwan National University (Databases specialization
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cs,dotnet,js,ts,html,css,react,postgres,mysql,powerbi,git,visualstudio,arduino&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,cs,dotnet,js,ts,html,css,react,postgres,mysql,git,visualstudio,arduino&theme=dark" />
 </p>
 
 ## Projects
@@ -50,6 +50,19 @@ Computer Science student at Helwan National University (Databases specialization
 - Couch, an entertainment rating web app
 - ESP-based IoT project for controlling a ceiling fan and light from a phone
 
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samplezz/Samplezz/cards/summary-dark.svg">
+    <img src="https://raw.githubusercontent.com/Samplezz/Samplezz/cards/summary-light.svg" width="400" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samplezz/Samplezz/cards/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/Samplezz/Samplezz/cards/languages-light.svg" width="400" alt="Most used languages">
+  </picture>
+</p>
+
 ## Contribution Graph
 
 <p align="center">
@@ -57,6 +70,10 @@ Computer Science student at Helwan National University (Databases specialization
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samplezz/Samplezz/output/github-snake-dark.svg" />
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/Samplezz/Samplezz/output/github-snake.svg" />
   </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Samplezz&label=Profile+Views&color=0e75b6&style=flat&base=404" />
 </p>
 
 ## Contact
